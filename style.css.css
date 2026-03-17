@@ -1,0 +1,179 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Inter",sans-serif;
+}
+.cus-container{
+    max-width: 1200px;
+    padding: 0 15px;
+    margin: 0 auto;
+
+}
+header{
+    background-color: #ffe887;
+    text-align: center;
+    padding: 20px 0;
+}
+header h2{
+    color: brown;
+    font-size: 22px;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.section-heading h2{
+    text-align: center;
+    color: black;
+    font-size:50px ;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+header ul{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    color: black;
+    list-style-type:none;
+
+}
+header ul li a{
+    color: black;
+    font-size: 18px;
+}
+.banner{
+height: 600px;
+background-image: url("Rajwada-\ The\ Traditional\ Style\ Restaurant\ In\ Jabalpur\ _\ Design\ cloud.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+color: white;
+}
+.menu{
+padding:60px 0;
+background-color:#fff8e7;
+text-align:center;
+}
+
+.menu h2{
+margin-bottom:40px;
+color:#8b0000;
+font-size:32px;
+}
+
+.card{
+border:none;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card-img-top{
+height:300px;
+object-fit:cover;
+}
+
+.card-body{
+text-align:center;
+}
+
+.card-title{
+color:#8b0000;
+font-weight:bold;
+}
+
+.card-text{
+color:#555;
+}
+
+.price{
+font-size:18px;
+font-weight:bold;
+color:#333;
+}
+.reviews{
+padding:40px 0;
+text-align:center;
+background:#d2aa4d;
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+color:white;
+margin-top:0;
+}
+
+.reviews h2{
+margin-bottom:30px;
+color: brown;
+}
+
+.review-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.review{
+max-width:300px;
+font-size:20px;
+}
+
+.review h4{
+color:#f39c12;
+margin:10px 0;
+}
+
+.review span{
+font-weight:bold;
+color:#8b0000;
+}
+.action-buttons{
+text-align:center;
+margin-top:30px;
+}
+
+.btn-book, .btn-contact{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn-book{
+background:#8b0000;
+color:white;
+}
+
+.btn-contact{
+background:#8b0000;;
+color:#ffffff;
+}
+
+.btn-book:hover{
+background:#a30000;
+transform:scale(1.05);
+
+}
+
+.btn-contact:hover{
+background:brown;
+color:#f2f2f2;
+transform:scale(1.05);
+}
+
